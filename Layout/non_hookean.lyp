@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<layer-properties>
+  <properties>
+    <frame-color>#ff7399</frame-color>
+    <fill-color>#ff7399</fill-color>
+    <dither-pattern>I2</dither-pattern>
+    <visible>true</visible>
+    <name>SiN etching 1/0</name>
+    <source>1/0@1</source>
+  </properties>
+  <properties>
+    <frame-color>#be8cff</frame-color>
+    <fill-color>#be8cff</fill-color>
+    <dither-pattern>I3</dither-pattern>
+    <visible>true</visible>
+    <name>ALD Al2O3 etching 2/0</name>
+    <source>2/0@1</source>
+  </properties>
+  <properties>
+    <frame-color>#9286ff</frame-color>
+    <fill-color>#9286ff</fill-color>
+    <dither-pattern>I3</dither-pattern>
+    <visible>true</visible>
+    <name>Backside etching (before mirror) 3/0</name>
+    <source>3/0@1</source>
+  </properties>
+  <properties>
+    <frame-color>#548aff</frame-color>
+    <fill-color>#548aff</fill-color>
+    <dither-pattern>I2</dither-pattern>
+    <visible>true</visible>
+    <name>Backside etching (after mirror) 4/0</name>
+    <source>4/0@1</source>
+  </properties>
+  <properties>
+    <frame-color>#ffb544</frame-color>
+    <fill-color>#ffb544</fill-color>
+    <dither-pattern>I3</dither-pattern>
+    <visible>true</visible>
+    <name>Wafer edge 10/0</name>
+    <source>10/0@1</source>
+  </properties>
+  <properties>
+    <frame-color>#96ed52</frame-color>
+    <fill-color>#96ed52</fill-color>
+    <dither-pattern>I2</dither-pattern>
+    <visible>true</visible>
+    <name>Piece inner edge 20/0</name>
+    <source>20/0@1</source>
+  </properties>
+  <properties>
+    <frame-color>#edec60</frame-color>
+    <fill-color>#edec60</fill-color>
+    <dither-pattern>I3</dither-pattern>
+    <visible>true</visible>
+    <name>Piece outer edge 21/0</name>
+    <source>21/0@1</source>
+  </properties>
+</layer-properties>
